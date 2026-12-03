@@ -142,5 +142,5 @@
 			
 		}
 	},
-	"requirements": ["graphite/250","thorium/300","精炼硅/50","plastanium/100"]
+	"requirements": ["graphite/80","thorium/25","silicon/50","plastanium/40"]
 }
