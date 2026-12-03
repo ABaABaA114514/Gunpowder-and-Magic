@@ -1,0 +1,38 @@
+{
+    "type": "unitFactory",
+    "name": "基础单位制造工厂",
+    "description":"制造基础单位:原点，制造出的单位可直接投入战场，也可以进入不同重构工厂择向重构升级",
+    "details":"",
+    "size": 3,
+    "health":400,
+    "consumes":
+    {
+		"power":1.2
+	},
+    "plans": 
+    [
+        {
+            "unit": "原点",
+            "requirements": ["lead/20","silicon/10","graphite/8"],
+            "time": 1500
+        }
+
+    ],
+    "requirements":
+    [
+        "silicon/80",
+        "copper/100",
+        "lead/60",
+        "graphite/20"
+    ],
+    "category": "units",
+    "research":{
+	"parent":"ground-factory",
+	"requirements": [
+        "silicon/800",
+        "copper/1000",
+        "lead/600",
+        "graphite/200"
+    ]
+}
+}

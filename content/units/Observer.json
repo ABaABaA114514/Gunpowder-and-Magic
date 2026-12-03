@@ -1,0 +1,63 @@
+{
+	"type": "flying",
+	"localizedName": "观察者",
+	"description":"He is watching",
+	"details":"Error",
+	"flying": true,                    
+	"health": 100,
+	"lowAltitude": false, 
+	"rotateSpeed": 1.2,
+	"armor": 999999999,
+	"targetAir":true,
+	"circleTarget":false,
+	"omniMovement":true,
+	"engineSize":0,
+	"playerControllable": false,
+	"drawCell":false,
+	"targetGround":true,
+	"hitSize": 28,
+	"speed": 2,
+	"engines":
+ 	[
+    	{
+            "x": 0,
+    	    "y": 0,
+    	    "radius": 0,
+            "rotation": -90
+        }
+		
+	],
+	"abilities": 
+	[
+		//滚木
+	],
+	"weapons": 
+	[
+		{
+        	"x": 0,
+        	"y": 3,
+      		"reload": 600,
+      		"rotate": true,
+      		"mirror": false,
+			"shootEffect":"none",
+      		"bullet":
+	 		{
+        		"type": "BasicBulletType",
+        		"speed": 20,
+        		"damage": 800,
+        		"width": 0,
+        		"height": 0,
+				"lifetime":45,
+        		"hitSize": 10,
+				"collidesAir":true,
+				"trailWidth": 0,
+				"hitEffect":"none"
+        		"trailLength": 0,
+				"hitColor": "5fcde4"
+        		"trailColor": "5fcde4",
+        		"frontColor": "5fcde4",
+				"collidesGround":true,
+      		}
+		}
+	]
+} 

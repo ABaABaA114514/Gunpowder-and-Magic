@@ -1,0 +1,53 @@
+{
+    "name": "熔融",
+    "description":"向敌人发射超高温火焰，装甲厚重",
+    "type": "mech",
+    "health": 1200,
+    "armor": 8,
+    "hitSize": 16,
+    "rotateSpeed": 0.9,
+    "speed": 0.4,
+    "itemCapacity": 20,
+    "abilities": [
+    ],
+    "weapons": [
+        {
+            "name": "火焰喷射器",
+            "x": 11.8,
+            "y": 0,
+            "top":false,
+            "mirror": true,
+            "continuous": true,//持续
+            "alwaysContinuous": true,//持续
+            "ejectEffect": "none",//无抛壳
+            "shootSound": "laserbeam",
+            "alternate": false,//交替
+            "bullet": {
+                "type": "ContinuousFlameBulletType",//持续火焰
+                "collides": true,
+                "collidesTiles": true,
+                "collidesAir": true,
+                "collidesGround": true,
+                "colors": ["e01b04","d33e2c","d3612c","d3612c","eacf3e"],//渐变色（asthosus泽塔）
+                "length": 85,
+                "width": 4,
+                "drawFlare": false,//火焰耀斑绘制
+                "damageInterval": 10,//伤害间隔
+                "damage": 60,//一次伤害
+                "pierceArmor": true,//穿甲
+                "pierceCap": 3,//n倍穿透
+                "hitEffect": {
+                    "particles": 5,
+                    "sizeFrom": 2,
+					"length":1,
+					"baseLength":2,
+                    "sizeTo": 3,
+                    "lifetime": 40,
+                    "colorFrom": "fff200",
+                    "colorTo": "c1b922"
+                },//命中特效
+                "despawnEffect": "none"//消失特效
+            }
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "type": "GenericCrafter",
+    "name": "粒子提取器",
+    "description": "通过大量电力提取宇宙中游荡的魔法粒子",
+    "details": "好强大的东西",
+    "itemCapacity": 120,
+    "health": 1800,
+    "size": 3,
+    "hasPower": true,
+    "hasItems": true,
+    "craftTime": 900,
+    "craftEffect":
+    {
+        "type":"ParticleEffect",
+        "particles":18,
+        "sizeFrom":20,
+        "sizeTo":0,
+        "lifetime":60,
+        "colorFrom":"7336aa",
+        "colorTo":"6014a4",
+        "cone":360
+    },
+    "canOverdrive":true,
+    "drawer": {
+        "type": "DrawMulti",
+        "drawers": [
+            "DrawDefault",
+            {
+                "type": "DrawRegion",
+                "spinSprite": true,
+                "rotateSpeed": 10,
+                "suffix": "-rotation"
+            },
+            {
+                "type": "DrawRegion",
+                "suffix": "-top"
+            }
+        ]
+    },
+    "consumes": 
+    {
+        "power": 18,
+        "items": 
+        [
+            "metaglass/6",
+            "plastanium/4"
+        ],
+    },
+    "outputItem": 
+    {
+        "item": "魔法粒子",
+        "amount": 1
+    },
+    "requirements": [
+    "silicon/95",
+	"metaglass/200",
+	"lead/500",
+	"plastanium/100",
+	"graphite/300"
+    ],
+    "category": "crafting"
+}

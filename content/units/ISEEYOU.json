@@ -1,0 +1,63 @@
+{
+	"type": "flying",
+	"localizedName": "ISEEYOU",
+	"description":"YOUDONT",
+	"details":"YOUCANNOT",
+	"flying": true,                    
+	"health": 400,
+	"lowAltitude": false, 
+	"rotateSpeed": 6,
+	"armor": 1000,
+	"targetAir":true,
+	"circleTarget":false,
+	"drawCell":false,
+	"omniMovement":true,
+	"engineSize":0,
+	"targetGround":true,
+	"hitSize": 10,
+	"speed": 5,
+	"playerControllable": false,
+	"engines":
+ 	[
+    	{
+            "x": 0,
+    	    "y": 0,
+    	    "radius": 0,
+            "rotation": -90
+        }
+		
+	],
+	"abilities": 
+	[
+		//滚木
+	],
+	"weapons": 
+	[
+		{
+        	"x": 0,
+        	"y":0,
+      		"reload": 60,
+      		"rotate": true,
+			"shootEffect":"none",
+      		"mirror": false,
+      		"bullet":
+	 		{
+        		"type": "LaserBulletType",
+        		"damage": 66,
+				"lifetime":8,
+				"pierceArmor": true,
+				"collidesAir":true,
+				"collidesGround":true,
+        		"pierce": true,
+				"length": 120.0,
+                "width": 20,
+				"colors":	["150616", "1c0f1d", "4a4a4a"],
+				"hitColor": "4a4a4a",
+        		"trailColor": "4a4a4a",
+        		"frontColor": "4a4a4a",
+        		"pierceBuilding":true,
+				"pierceCap":6
+      		}
+		}
+	]
+} 

@@ -1,0 +1,40 @@
+{
+    "name": "陆军强攻型定向重构工厂",
+    "description": "将'原点'定向重构为'猎手'",
+    "type": "Reconstructor",
+    "category": "units",
+    "requirements": 
+    [
+        "silicon/105",
+	    "metaglass/20",
+	    "lead/40",
+	    "graphite/30"
+    ],
+    "health": 600,
+    "size": 4,
+    "consumes": {
+        "power": 1.5,
+        "items": {
+            "items": [
+                "graphite/15",
+                "silicon/25",
+                "lead/30"
+            ]
+        }
+    },
+    "upgrades": [
+        [
+            "原点","猎手"
+        ],
+    ],
+    "constructTime": 600,
+    "research":{
+	"parent":"基础单位制造厂",
+	"requirements": [
+        "silicon/800",
+        "metaglass/1000",
+        "lead/800",
+        "graphite/600"
+    ],
+}
+}

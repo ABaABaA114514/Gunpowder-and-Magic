@@ -1,0 +1,72 @@
+{
+	"type": "mech",
+	"name": "稻草",
+	"description":"修复附近的友军，发射有修复建筑能力的子弹，具有低阶灵魂",
+	"squareShape": true,
+	"rotateSpeed": 1.8,
+	"speed": 0.7,
+	"range":130,
+	"hitSize": 12.5,
+	"health": 450,
+	"buildSpeed": 0.5,
+	"armor": 2,
+	"itemCapacity": 40,
+	"faceTarget": true,
+	"abilities": [
+        {
+            "type": "RepairFieldAbility",
+            "range": 32,
+            "amount": 40,
+            "reload": 300
+        }
+    ],
+			"weapons": [
+		{
+			"name":"稻草-武器",
+			"reload": 12,
+			"recoil": 0.8,
+			"x": 8.2,
+			"top": false,
+			"y": 0,
+			"rotate": false,
+			"mirror": true,
+			"inaccuracy": 1,
+			"ejectEffect": "casing1",
+			"shootSound": "shoot",
+			"alternate": true,
+			
+			"bullet": {
+				"shootEffect": {
+                    "type": "WaveEffect",
+                    "particles": 1,
+                    "sizeFrom": 4,
+					"length":0,
+					"baseLength":0,
+                    "sizeTo": 2,
+                    "lifetime": 30,
+                    "colorFrom": "84f490",
+                    "colorTo": "84f490"
+                },
+				"damage": 15,
+				"speed": 10,
+				"healPercent":1,
+				"pierceBuilding":true,
+				"pierce":true,
+				"pierceCap":3,
+				"lifetime": 12,
+				"backColor":"84f490",
+				"frontColor":"84f490",
+				"collidesAir":true,
+				"trailColor":"f9c460",
+				"collidesGround":true,
+				"width": 6,
+				"height": 16
+
+			}
+		},
+	],
+	"research":{
+	"parent":"原点",
+	"requirements": ["lead/200","silicon/1000","graphite/400","metaglass/200"]
+}
+}

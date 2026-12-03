@@ -1,0 +1,396 @@
+{
+	"type": "legs",
+	"localizedName": "TTFOLSBC",
+	"description":"[red]Zpv tff ju",
+	"details":"Err",
+	"flying": true,                    
+	"health":1000000000,
+	"lowAltitude": true, 
+	"rotateSpeed": 0.5,
+	"legPairOffset": 3,
+	"legExtension": 10,
+	"legBaseOffset": 4,
+	"stepShake": 20,
+	"legCount": 18,
+	"legLength": 180,
+	"legMoveSpace": 5,
+	"crushDamage":6666,
+	"armor": 100000,
+	"targetAir":true,
+	"playerControllable": false,
+	"circleTarget":false,
+	"omniMovement":true,
+	"engineSize":0,
+	"targetGround":true,
+	"hitSize": 128,
+	"drawCell":false,
+	"speed": 1,
+	"engines":
+ 	[
+    	{
+            "x": 0,
+    	    "y": 0,
+    	    "radius": 0,
+            "rotation": -90
+        }
+		
+	],
+	"abilities": 
+	[
+		{
+        "type": "StatusFieldAbility",
+        "range": 1600,
+		"reload":600,
+		"duration":600,
+		"effect":"lhzl",
+		"activeEffect":{
+					"type": "ParticleEffect",
+                    "region":"darkness-let",
+                    "particles": 1,
+                    "sizeFrom": 325,
+					"length":0,
+					"baseLength":0,
+                    "sizeTo": 16,
+                    "lifetime": 120,
+                    "colorFrom": "ab0000",
+                    "colorTo": "ab0000",
+					"followParent":true
+		}
+    },
+	{
+        "type": "StatusFieldAbility",
+        "range": 8,
+		"reload":600,
+		"effect":"Nbtfs",
+		"duration":600
+
+    }
+	],
+	"weapons": 
+	[
+		{
+        	"x": 20,
+        	"y": 6,
+      		"reload": 120,
+      		"rotate": true,
+			"shootEffect":"none",
+      		"mirror": true,
+      		"bullet":
+	 		{
+        		"type": "LaserBulletType",
+        		"damage": 666,
+				"lifetime":8,
+				"collidesAir":true,
+				"collidesGround":true,
+        		"pierce": true,
+				"length": 320.0,
+                "width": 60,
+				"colors":	["150616", "1c0f1d", "4a4a4a"],
+				"hitColor": "4a4a4a",
+        		"trailColor": "4a4a4a",
+        		"frontColor": "4a4a4a",
+        		"pierceBuilding":true,
+				"pierceCap":6
+      		}
+		}
+		{
+        	"x": 20,
+        	"y": 20,
+      		"reload": 80,
+      		"rotate": true,
+			"shootEffect":"none",
+      		"mirror": true,
+      		"bullet":
+	 		{
+        		"type": "LaserBulletType",
+        		"damage": 666,
+				"lifetime":8,
+				"collidesAir":true,
+				"collidesGround":true,
+        		"pierce": true,
+				"length": 220.0,
+                "width": 40,
+				"colors":	["150616", "1c0f1d", "4a4a4a"],
+				"hitColor": "4a4a4a",
+        		"trailColor": "4a4a4a",
+        		"frontColor": "4a4a4a",
+        		"pierceBuilding":true,
+				"pierceCap":6
+      		}
+		}
+		{
+        	"x": 14,
+        	"y": -10,
+      		"reload": 60,
+      		"rotate": true,
+      		"mirror": true,
+			"shootEffect":"none",
+      		"bullet":
+	 		{
+        		"type": "LaserBulletType",
+        		"damage": 666,
+				"lifetime":8,
+				"collidesAir":true,
+				"collidesGround":true,
+        		"pierce": true,
+				"length": 220.0,
+                "width": 40,
+				"colors":	["150616", "1c0f1d", "4a4a4a"],
+				"hitColor": "4a4a4a",
+        		"trailColor": "4a4a4a",
+        		"frontColor": "4a4a4a",
+        		"pierceBuilding":true,
+				"pierceCap":6
+      		}
+		}
+		{
+        	"x": 0,
+        	"y": 0,
+      		"reload": 600,
+      		"rotate": true,
+      		"mirror": false,
+			"shootEffect":"none",
+      		"bullet":
+	 		{
+        		"type": "BasicBulletType",
+        		"speed": 2,
+        		"damage": 999,
+        		"width": 10,
+        		"height": 35,
+				"lifetime":400,
+        		"hitSize": 12,
+				"trailWidth": 3.5,
+				"shootEffect":"none",
+        		"trailLength": 15,
+				"homingPower":0.1,
+				"homingRange":600,
+				"homingDelay":20,
+				"collidesAir":true,
+				"hitEffect": {
+                    "type": "ParticleEffect",
+                    "region":"darkness-zz",
+                    "particles": 1,
+                    "sizeFrom": 32,
+                    "sizeTo": 0,
+                    "sizeInterp":"pow10In",
+                    "lifetime": 60,
+                    "colorFrom": "ffffff",
+                    "colorTo": "666666"
+                },
+				"hitColor": "a2a2a2",
+        		"trailColor": "a2a2a2",
+        		"frontColor": "a2a2a2",
+				"status":"crazy",
+				"statusDuration":300,
+				"backColor":"a2a2a2",
+				"collidesGround":true
+      		}
+		},
+		{
+        	"x": 0,
+        	"y": 50,
+      		"reload": 1200,
+      		"rotate": true,
+      		"mirror": false,
+      		"bullet":
+	 		{
+				"shootEffect":"none",
+        		"type": "BasicBulletType",
+        		"speed": 1,
+        		"damage": 25,
+        		"width": 0,
+        		"height": 0,
+				"lifetime":0,
+        		"hitSize": 0,
+				"collidesAir":true,
+				"hitColor": "5fcde4",
+        		"trailColor": "5fcde4",
+        		"frontColor": "5fcde4",
+				"collidesGround":true,
+        		"pierce": true,
+        		"pierceBuilding":true,
+				"spawnUnit":"ISEEYOU"
+      		}
+		}
+		{
+        	"x": 20,
+        	"y": 5,
+      		"reload": 12,
+      		"rotate": true,
+      		"mirror": false,
+      		"bullet":
+	 		{
+				"shootEffect":"none",
+        		"type": "BasicBulletType",
+        		"speed": 20,
+        		"damage": 80,
+        		"width": 45,
+        		"height": 5,
+				"lifetime":600,
+        		"hitSize": 10,
+				"collidesAir":true,
+				"lightning":5,
+				"lightningDamage":5,
+				"lightningLength":16,
+				"lightningColor":"150616",
+				"trailWidth": 3.5,
+        		"trailLength": 40,
+				"hitColor": "150616",
+				"circleShooter":true,
+				"circleShooterRadius":120,
+				"circleShooterRadiusSmooth":2,
+        		"trailColor": "150616",
+        		"frontColor": "150616",
+				"backColor":"150616",
+				"collidesGround":true,
+				"fragBullets":2,
+				"fragRandomSpread":30,
+				"fragVelocityMin":3,
+				"fragVelocityMax":3.5,
+				"fragSpread":0,
+				"fragBullet":
+				{
+					"type": "BasicBulletType",
+        			"speed": 3,
+        			"damage": 110,
+					"splashDamageRadius":9,
+					"splashDamage":110,
+        			"width": 10,
+					"lifetime": 80,
+        			"height": 15,
+					"lightningColor":"150616",
+	 				"hitColor": "150616",
+        			"backColor": "150616",
+					"healPercent":0,
+					"homingPower":0.2,
+					"homingRange":430,
+					"homingDelay":15,
+					"trailWidth": 3.5,
+        			"trailLength": 40,
+        			"trailColor": "150616",
+        			"frontColor": "150616",
+      		}
+		}
+		}
+		{
+			"x": 0,
+        	"y": -3,
+			"inaccuracy":0,
+      		"reload": 900,
+			"shoot": {
+                "shots": 6,
+        		"shotDelay": 40
+        },
+      		"rotate": false,
+			"shootStatus":"unmoving",
+			"shootStatusDuration":240,
+      		"mirror": false,
+			"bullet":{
+			"shootEffect": {
+                    "type": "ParticleEffect",
+                    "region":"darkness-generate",
+                    "particles": 1,
+                    "sizeFrom": 62,
+					"length":0,
+					"baseLength":0,
+                    "sizeTo": 62,
+                    "lifetime": 42,
+                    "colorFrom": "ab0000",
+                    "colorTo": "ab0000",
+					"rotWithParent":true,
+					"followParent":true
+                },
+			"width": 0,
+			"sprite":"darkness-shoot",
+   			"height": 0,
+			"hitSize":30,
+			"lifetime":15,
+			//穿透数量，不能填0
+			"speed": 30,//子弹速度（输入数字×8）
+			"damage": 8,//伤害
+			//"lightning":12,
+			"backColor":"ab0000",
+			"frontColor":"ab0000",
+			"trailColor":"ab0000",
+			"trailWidth":0,
+			"trailLength":50,
+			//"lightningDamage":5,
+			//"lightningLength":6,
+			//"lightningColor":"ab0000",
+			"fragBullets":1,
+			"fragRandomSpread":30,
+			"fragSpread":0,
+			//"fragLifeMin":10,
+			//"fragLifeMax":10,
+			//"fragVeloctiyMin":-25,
+			//"fragVeloctiyMax":-25,
+			"fragBullet":{
+			"shootEffect": "shootSmall",
+			"width": 0,
+			"sprite":"darkness-shoot",
+   			 "height": 0,
+			"lifetime":18,
+			"pierceBuilding":true,//穿透数量，不能填0
+			"pierce":true,
+			"speed": -48,//子弹速度（输入数字×8）
+			"damage": 8,//伤害
+			"lightning":3,
+			"backColor":"ab0000",
+			"frontColor":"ab0000",
+			"trailColor":"ab0000",
+			"trailWidth":0,
+			"trailLength":50,
+			"hitEffect": {
+                    "type": "ParticleEffect",
+                    "region":"darkness-set",
+                    "particles": 1,
+                    "sizeFrom": 64,
+                    "sizeTo": 0,
+                    "sizeInterp":"pow10In",
+                    "lifetime": 40,
+                    "colorFrom": "ab0000",
+                    "colorTo": "ab0000"
+                },
+
+			"lightningDamage":5,
+			"lightningLength":6,
+			"lightningColor":"ab0000",
+			"fragBullets":1,
+			"fragRandomSpread":0,
+			"fragSpread":0,
+			//"fragLifeMin":35,
+			//"fragLifeMax":35,
+			//"fragVeloctiyMin":-70,
+			//"fragVeloctiyMax":-70,
+			"fragBullet":{
+			"type": "BasicBulletType",
+  			"width": 64,
+			"height": 160,
+			"shrinkY":0,
+			"backColor":"ab0000",
+			"speed":-50,
+			"pierceArmor": true,
+			"pierce":true,
+			"frontColor":"ab0000",
+			"hitEffect": {
+                    "type": "ParticleEffect",
+                    "region":"darkness-hit",
+                    "particles": 1,
+                    "sizeFrom": 32,
+                    "sizeTo": 0,
+                    "sizeInterp":"pow10In",
+                    "lifetime": 60,
+                    "colorFrom": "ab0000",
+                    "colorTo": "ab0000"
+                },
+			"lifetime":40,
+			"pierceBuilding":true,
+			"trailColor":"ab0000",
+			"sprite":"darkness-shoot",
+			"damage": 6666
+					}
+	   			}
+			}
+		}
+	]
+} 

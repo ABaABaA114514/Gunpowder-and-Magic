@@ -1,0 +1,73 @@
+{
+	"type": "mech",
+	"name": "原点",
+	"description":"所有单位的起点，向敌人发射标准子弹和微型榴弹，具有低阶灵魂",
+	"squareShape": true,
+	"rotateSpeed": 3,
+	"speed": 1,
+	"hitSize": 8.5,
+	"health": 175,
+	"armor": 1,
+	"range":100,
+	"itemCapacity": 15,
+	"faceTarget": true,
+			"weapons": [
+		{
+			"name":"原点-内侧武器",
+			"reload": 18,
+			"recoil": 0.5,
+			"x": -3.3,
+			"top": false,
+			"y": -0.1,
+			"rotate": false,
+			"mirror": true,
+			"inaccuracy": 1,
+			"ejectEffect": "casing1",
+			"shootSound": "shoot",
+			"alternate": true,
+			
+			"bullet": {
+				"damage": 9,
+				"speed": 6,
+				"lifetime": 25,
+				"collidesAir":true,
+				"collidesGround":true,
+				"width": 8,
+				"height": 8
+
+			}
+		},
+		{
+			"name":"原点-外侧武器",
+			"reload": 65,
+			"x": -4.7,
+			"top": false,
+			"y": -0.1,
+			"rotate": false,
+			"mirror": true,
+			"inaccuracy": 0,
+			"ejectEffect": "casing1",
+			"shootSound": "shoot",
+			"alternate": false,
+			
+			"bullet": {
+				"type": "ArtilleryBulletType",
+				"damage": 1,
+				"speed": 4,
+				"splashDamageRadius":4,
+				"collidesAir":false,
+			    "collidesGround":true,
+				"splashDamage":20,
+				"buildingDamageMultiplier": 1.2,
+				"lifetime": 30,
+				"width": 10,
+				"height": 8
+
+			}
+		}
+	],
+	"research":{
+	"parent":"dagger",
+	"requirements": ["lead/200","silicon/1000","graphite/400"]
+}
+}

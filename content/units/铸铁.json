@@ -1,0 +1,131 @@
+{
+	"type": "mech",
+	"name": "铸铁",
+	"description":"会移动的堡垒，极为厚重的装甲，为轻型单位提供掩护，装备穿甲脉冲炮，对敌人高装甲单位进行毁灭性打击，装备远程导弹发射器，先敌开火，先敌击毁",
+	"squareShape": true,
+	"rotateSpeed": 0.6,
+	"speed": 0.18,
+	"hitSize": 22.5,
+	"health": 12000,
+	"range":160,
+	"armor": 20,
+	"itemCapacity": 40,
+	"faceTarget": true,
+	"abilities": [
+  {
+        "type":"ShieldRegenFieldAbility",
+        "reload": 300,
+        "range": 60,
+        "amount":80,
+        "max": 800
+        }
+    ],
+			"weapons": [
+		{
+			"name":"铸铁-主炮",
+			"reload": 180,
+			"recoil": 5,
+			"x": 16.5,
+			"top": false,
+			"y": 0,
+			"rotate": false,
+			"mirror": true,
+			"inaccuracy": 1,
+			"ejectEffect": "casing1",
+			"shootSound": "shootBig",
+			"alternate": true,
+			
+			"bullet": {
+				"shootEffect": {
+                    "particles": 6,
+                    "sizeFrom": 8,
+					"length":0,
+					"baseLength":0,
+                    "sizeTo": 2,
+                    "lifetime": 30,
+                    "colorFrom": "ffe767",
+                    "colorTo": "f9c460"
+                },
+				"damage": 100,
+				"speed": 8,
+				"pierceArmor": true,
+				"pierceBuilding":true,
+				"hitsize":10,
+				"pierce":true,
+				"pierceCap":66,
+				"lifetime": 24,
+				"backColor":"f9c460",
+				"frontColor":"f9c460",
+				"collidesAir":true,
+				"collidesGround":true,
+				"width": 0,
+				"height": 25,
+				"bulletInterval":4,
+				"intervalBullets":4,
+				"intervalSpread":45,
+				"intervalBullet":{
+		"type": "BasicBulletType",
+		"shootEffect": {
+                    "particles": 6,
+                    "sizeFrom": 4,
+					"length":0,
+					"baseLength":0,
+                    "sizeTo": 2,
+                    "lifetime": 30,
+                    "colorFrom": "ffe767",
+                    "colorTo": "f9c460"
+        },
+        "speed": 0,
+        "damage": 20,
+        "width": 0,
+        "height": 0,
+		"lifetime":0,
+        "pierce": true,
+		"status":"unmoving",
+		"statusDuration":60,
+		"lightning":2,
+		"lightningDamage":55,
+		"lightningLength":8,
+		"lightningColor":"fff47e"
+			}
+	}
+		},
+		{
+			"name":"导弹发射器",
+			"reload": 420,
+			"x": 5,
+			"top": true,
+			"y": -5,
+			"rotate": true,
+			"rotateSpeed": 0.8,
+			"mirror": true,
+			"inaccuracy": 8,
+			"ejectEffect": "casing1",
+			"shootSound": "shoot",
+			"alternate": false,
+			"shoot": {
+                "shots": 12,
+                "shotDelay": 10
+            },
+			"bullet": {
+				"damage": 10,
+				"type": "ArtilleryBulletType",
+				"speed": 6,
+				"sprite":"darkness-导弹",
+				"splashDamageRadius":16,
+				"collidesAir":false,
+			    "collidesGround":true,
+				"splashDamage":85,
+				"buildingDamageMultiplier": 0.8,
+				"lifetime": 120,
+				"width": 10,
+				"height": 25
+
+			}
+		}
+	],
+	"research":{
+	"parent":"熔融",
+	"requirements": ["lead/200","silicon/1000","graphite/400","metaglass/200"]
+}
+}

@@ -1,0 +1,103 @@
+{
+	"type": "mech",
+	"name": "猎手",
+	"description":"向敌人发射碎甲炮弹和4连装导弹，具有低阶灵魂",
+	"squareShape": true,
+	"rotateSpeed": 2,
+	"speed": 0.6,
+	"range":150,
+	"hitSize": 12.5,
+	"health": 520,
+	"armor": 3,
+	"itemCapacity": 20,
+	"faceTarget": true,
+			"weapons": [
+		{
+			"name":"猎手-主炮",
+			"reload": 120,
+			"recoil": 1,
+			"x": 6.5,
+			"top": false,
+			"y": 0,
+			"rotate": false,
+			"mirror": true,
+			"inaccuracy": 1,
+			"ejectEffect": "casing1",
+			"shootSound": "shoot",
+			"alternate": true,
+			
+			"bullet": {
+				"shootEffect": {
+                    "type": "WaveEffect",
+                    "particles": 1,
+                    "sizeFrom": 8,
+					"length":0,
+					"baseLength":0,
+                    "sizeTo": 2,
+                    "lifetime": 30,
+                    "colorFrom": "ffe767",
+                    "colorTo": "f9c460"
+                },
+				"damage": 60,
+				"speed": 15,
+				"pierceBuilding":true,
+				"pierce":true,
+				"pierceCap":3,
+				"lifetime": 12,
+				"backColor":"f9c460",
+				"armorMultiplier":-1,
+				"frontColor":"f9c460",
+				"collidesAir":true,
+				"trailColor":"f9c460",
+				"trailLength":24,
+				"trailWidth":2,
+				"collidesGround":true,
+				"width": 4,
+				"height": 10
+
+			}
+		},
+		{
+			"reload": 280,
+			"x": 0,
+			"top": false,
+			"y": 0,
+			"rotate": false,
+			"mirror": true,
+			"inaccuracy": 0,
+			"ejectEffect": "casing1",
+			"shootSound": "shoot",
+			"alternate": false,
+			"shoot": {
+                "type": "ShootBarrel",
+                "barrels": [
+                 5.5,-7.5,-135,
+				 -5.5,-7.5,135
+                ],
+                "shots": 4,
+                "shotDelay": 10
+            },
+			"bullet": {
+				"homingPower":0.2,
+				"homingRange":430,
+				"homingDelay":16,
+				"damage": 12,
+				"speed": 4,
+				"sprite":"darkness-导弹",
+				"splashDamageRadius":4,
+				"collidesAir":false,
+			    "collidesGround":true,
+				"splashDamage":20,
+				"buildingDamageMultiplier": 1.2,
+				"lifetime": 120,
+				"width": 10,
+				"height": 8
+
+			}
+		}
+	],
+	"research":{
+	"parent":"原点",
+	"requirements": ["lead/200","silicon/1000","graphite/400","metaglass/200"]
+}
+}
