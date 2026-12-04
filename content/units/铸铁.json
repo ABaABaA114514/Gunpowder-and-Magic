@@ -32,7 +32,7 @@
 			"mirror": true,
 			"inaccuracy": 1,
 			"ejectEffect": "casing1",
-			"shootSound": "shootBig",
+			"shootSound":"shootEclipse",
 			"alternate": true,
 			
 			"bullet": {
@@ -101,7 +101,7 @@
 			"mirror": true,
 			"inaccuracy": 8,
 			"ejectEffect": "casing1",
-			"shootSound": "shoot",
+			"shootSound":"shootMissileLong",
 			"alternate": false,
 			"shoot": {
                 "shots": 12,

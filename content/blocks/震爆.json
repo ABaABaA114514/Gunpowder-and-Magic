@@ -16,7 +16,7 @@
 	"canOverdrive":true,
 	"range":400,
 	"shake":1,
-	"shootSound":"shootMissileLong",
+	"shootSound":"shootRipple",
 	"recoil":2,
 	"consumes":{
 		"coolant":{

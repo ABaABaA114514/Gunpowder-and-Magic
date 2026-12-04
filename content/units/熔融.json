@@ -20,7 +20,7 @@
             "continuous": true,//持续
             "alwaysContinuous": true,//持续
             "ejectEffect": "none",//无抛壳
-            "shootSound": "laserbeam",
+            "shootSound": "shootSublimate",
             "alternate": false,//交替
             "bullet": {
                 "type": "ContinuousFlameBulletType",//持续火焰

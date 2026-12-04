@@ -47,7 +47,7 @@
 			"mirror": true,
 			"inaccuracy": 0,
 			"ejectEffect": "casing1",
-			"shootSound": "shoot",
+			"shootSound":"shootArtillerySmall",
 			"alternate": false,
 			
 			"bullet": {

@@ -23,7 +23,7 @@
 			"mirror": true,
 			"inaccuracy": 1,
 			"ejectEffect": "casing1",
-			"shootSound": "shoot",
+			"shootSound":"shootSalvo",
 			"alternate": true,
 			
 			"bullet": {
@@ -66,7 +66,7 @@
 			"mirror": true,
 			"inaccuracy": 0,
 			"ejectEffect": "casing1",
-			"shootSound": "shoot",
+			"shootSound":"shootMerui",
 			"alternate": false,
 			"shoot": {
                 "type": "ShootBarrel",
