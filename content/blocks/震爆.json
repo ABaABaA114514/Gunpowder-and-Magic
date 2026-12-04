@@ -45,7 +45,7 @@
 			"collides":true,
 			"hittable":false,
 			"reflectable":false,
-			"sprite":"dp-zb-main-bullet-1",
+			"sprite":"darkness-zb-main-bullet-1",
 			"trailColor":"ff4343",
 			"trailLength":15,
 			"trailWidth":2,
@@ -56,7 +56,7 @@
 			"hitEffect":
 			 {
                 "type": "ParticleEffect",
-                "region":"dp-hit-dp-3",
+                "region":"darkness-hit-dp-3",
                 "particles": 1,
                 "sizeFrom": 45,
                 "sizeTo": 0,
@@ -70,7 +70,7 @@
 			"shootEffect":
 			 {
                 "type": "ParticleEffect",
-                "region":"dp-hit-dp-1",
+                "region":"darkness-hit-dp-1",
                 "particles": 1,
                 "sizeFrom": 6,
                 "sizeTo": 0,
@@ -97,7 +97,7 @@
         		"trailColor": "e81010",
 				"knockback":0,
         		"frontColor": "e81010",
-				"sprite":"dp-zb-bullet-1",
+				"sprite":"darkness-zb-bullet-1",
         		"trailWidth": 3.5,
         		"trailLength": 6,
 				"pierceBuilding":false,
@@ -118,7 +118,7 @@
         			"trailColor": "ffffff",
 					"knockback":0,
         			"frontColor": "ffffff",
-					"sprite":"dp-zb-bullet-1",
+					"sprite":"darkness-zb-bullet-1",
 					"shrinkY":0,
         			"trailWidth": 3.5,
         			"trailLength": 6,
@@ -126,7 +126,7 @@
 					"hitEffect":
 					 {
                 	"type": "ParticleEffect",
-                	"region":"dp-hit-dp-3",
+                	"region":"darkness-hit-dp-3",
                 	"particles": 1,
                 	"sizeFrom": 25,
                 	"sizeTo": 0,
@@ -142,5 +142,5 @@
 			
 		}
 	},
-	"requirements": ["graphite/80","thorium/25","silicon/50","plastanium/40"]
+	"requirements": ["graphite/120","thorium/25","silicon/60","plastanium/40"]
 }

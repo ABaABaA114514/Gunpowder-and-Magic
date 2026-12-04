@@ -1,0 +1,12 @@
+type: Duct
+name: 传送管道
+description: 它能比普通传送带更快的运输物品
+category: distribution
+alwaysUnlocked: false
+research: conveyor
+speed: 7.5
+health: 15
+bridgeReplacement: jcgdq
+requirements: [
+  copper/4,
+]
